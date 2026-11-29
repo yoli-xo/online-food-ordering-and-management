@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: white;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: white;
+}
+
+.logo {
+    color: #172554;
+    font-size: 38px;
+    letter-spacing: -2px;
+    font-weight: bold;
+}
+
+
+
+
+nav a {
+    text-decoration: none;
+    color: #172554;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F97316;
+}
+
+/* Home Section */
+.home {
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+
+    background: linear-gradient(
+        to right,
+        #172554 0%,
+        #304878 35%,
+        #8498bd 65%,
+        #e8edf7 100%
+    );
+}
+
+/* Text Content */
+.content {
+    color: white;
+    width: 65%;
+}
+
+.content h1 {
+    font-size: 52px;
+}
+
+.content h2 {
+    font-size: 65px;
+    margin-bottom: 25px;
+}
+
+.content h2 span {
+    color: #F97316;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Login */
+.login {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.login p {
+    margin-bottom: 0;
+}
+
+.login a {
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 10px 25px;
+    border-radius: 25px;
+}
+.login a:hover {
+    background-color: white;
+    color: #172554;
+}
+
+
+.signup {
+    display: inline-block;
+    background-color: #F97316;
+    color: white;
+    text-decoration: none;
+    padding: 13px 40px;
+    border-radius: 25px;
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+.signup:hover {
+    background-color: #ea580c;
+}
+
+
+
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+@media (max-width: 700px) {
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .login {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .food {
+    width: 100%;
+}
+
+.food img {
+    width: 280px;
+    height: 250px;
+}
+}
+
+
