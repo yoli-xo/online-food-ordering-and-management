@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodHub - Payment Method</title>
+    <link rel="stylesheet" href="payment style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="header">
+            <h1>Food ordering system</h1>
+            <p>Fresh food, delivered to you.</p>
+        </header>
+
+        <main class="payment-container">
+            <div class="payment-box">
+                <h2>Choose Payment Method</h2>
+                <p class="payment-text">Select how you would like to pay for your order.</p>
+
+                <form>
+                    <div class="order-summary">
+                        <h3>Order Summary</h3>
+                        <p>Food Order: <span>950 ETB</span></p>
+                        <p>Delivery Fee: <span>50 ETB</span></p>
+                        <p class="total">Total Amount: <span>1000 ETB</span></p>
+                    </div>
+
+                    <h3>Payment Options</h3>
+
+                    <div class="payment-option">
+                        <input type="radio" id="telebirr" name="payment" value="Telebirr" required>
+                        <label for="telebirr">Telebirr</label>
+                    </div>
+
+                    <div class="payment-option">
+                        <input type="radio" id="cbe" name="payment" value="CBE Birr">
+                        <label for="cbe">CBE Birr</label>
+                    </div>
+
+                    <div class="payment-option">
+                        <input type="radio" id="cash" name="payment" value="Cash on Delivery">
+                        <label for="cash">Cash on Delivery</label>
+                    </div>
+
+                    <button type="submit">Confirm Order</button>
+                </form>
+
+                <p class="back-text"><a href="cart.html">Back to Cart</a></p>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 FoodHub. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
