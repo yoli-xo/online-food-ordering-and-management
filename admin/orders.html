@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Orders Management</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        .sidebar {
+            width: 220px;
+            height: 100vh;
+            background-color: #263445;
+            position: fixed;
+            padding-top: 20px;
+        }
+
+        .sidebar h2 {
+            color: white;
+            text-align: center;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            padding: 15px;
+            text-decoration: none;
+        }
+
+        .sidebar a:hover {
+            background-color: #34495e;
+        }
+
+        .main {
+            margin-left: 240px;
+            padding: 25px;
+        }
+
+        h1 {
+            color: #263445;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            margin-top: 25px;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #263445;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .pending {
+            color: orange;
+            font-weight: bold;
+        }
+
+        .preparing {
+            color: blue;
+            font-weight: bold;
+        }
+
+        .delivered {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>Admin Panel</h2>
+
+        <a href="index.html">Dashboard</a>
+        <a href="orders.html">Orders</a>
+        <a href="customers.html">Customers</a>
+        <a href="deliveries.html">Deliveries</a>
+    </div>
+
+    <div class="main">
+        <h1>Orders Management</h1>
+        <p>View and manage customer orders.</p>
+
+        <table>
+            <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Food</th>
+                <th>Quantity</th>
+                <th>Total (Birr)</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Abel</td>
+                <td>Pizza</td>
+                <td>2</td>
+                <td>800</td>
+                <td class="pending">Pending</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Sara</td>
+                <td>Burger</td>
+                <td>1</td>
+                <td>350</td>
+                <td class="preparing">Preparing</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Daniel</td>
+                <td>Chicken</td>
+                <td>2</td>
+                <td>600</td>
+                <td class="delivered">Delivered</td>
+            </tr>
+
+        </table>
+    </div>
+
+</body>
+</html>
