@@ -1,151 +1,61 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Orders Management</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f5f5f0;
-        }
-
-        .sidebar {
-            width: 280px;
-            height: 100vh;
-            background: linear-gradient(to bottom, #2865b0, #06285d);
-            position: fixed;
-            padding-top: 20px;
-        }
-
-        .sidebar h2 {
-            color: white;
-            text-align: center;
-            margin-bottom: 55px;
-        }
-
-        .sidebar a {
-            display: block;
-            color: white;
-            padding: 20px;
-            margin-left: 25px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .sidebar a:hover {
-            background-color: #17477e;
-        }
-
-        .main {
-            margin-left: 320px;
-            padding: 30px;
-        }
-
-        h1, h2 {
-            color: #52677d;
-        }
-
-        p {
-            color: #777;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 25px;
-            background-color: white;
-        }
-
-        th, td {
-            padding: 18px;
-            text-align: left;
-            border-bottom: 1px solid #ddd;
-        }
-
-        th {
-            color: #52677d;
-        }
-
-        tr:hover {
-            background-color: #f1f1f1;
-        }
-
-        .pending {
-            color: orange;
-        }
-
-        .preparing {
-            color: blue;
-        }
-
-        .delivered {
-            color: green;
-        }
-    </style>
+    <title>Orders</title>
+    <link rel="stylesheet" href="admin.css">
 </head>
 
 <body>
 
     <div class="sidebar">
-
-        <h2>Food Ordering<br>System</h2>
+        <h2>Food Ordering System</h2>
 
         <a href="index.html">Dashboard</a>
         <a href="customers.html">Customers</a>
         <a href="restaurants.html">Restaurants</a>
         <a href="orders.html">Orders</a>
         <a href="deliverers.html">Deliverers</a>
-
     </div>
 
     <div class="main">
-
         <h1>Orders</h1>
-        <p>Manage customer orders in the system.</p>
+        <p>Manage food orders placed by customers.</p>
 
         <h2>Order List</h2>
 
         <table>
-
             <tr>
                 <th>Order ID</th>
                 <th>Customer</th>
-                <th>Food</th>
-                <th>Quantity</th>
-                <th>Total (Birr)</th>
+                <th>Restaurant</th>
+                <th>Total Amount</th>
                 <th>Status</th>
             </tr>
 
             <tr>
-                <td>1</td>
-                <td>Rekik</td>
-                <td>Pizza</td>
-                <td>2</td>
-                <td>800</td>
-                <td class="pending">Pending</td>
+                <td>101</td>
+                <td>Abel</td>
+                <td>Pizza House</td>
+                <td>850 ETB</td>
+                <td>Pending</td>
             </tr>
 
             <tr>
-                <td>2</td>
-                <td>Newal</td>
-                <td>Burger</td>
-                <td>1</td>
-                <td>350</td>
-                <td class="preparing">Preparing</td>
+                <td>102</td>
+                <td>Sara</td>
+                <td>Burger House</td>
+                <td>650 ETB</td>
+                <td>Delivered</td>
             </tr>
 
             <tr>
-                <td>3</td>
-                <td>Natnael</td>
-                <td>Chicken</td>
-                <td>2</td>
-                <td>600</td>
-                <td class="delivered">Delivered</td>
+                <td>103</td>
+                <td>Daniel</td>
+                <td>Food Corner</td>
+                <td>500 ETB</td>
+                <td>Preparing</td>
             </tr>
-
         </table>
-
     </div>
 
 </body>
