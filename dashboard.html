@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Hub - Owner Dashboard</title>
+    <link rel="stylesheet" href="owner.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="logo">
+          <h1>FOOD <span class="hub-text">HUB</span></h1>
+          <p>Delicious Food, Delivered</p>
+        </div>
+
+        <div class="owner-info">
+          <h3>Restaurant Owner</h3>
+        </div>
+
+        <nav>
+          <a href="dashboard.html" class="active"> Dashboard</a>
+          <a href="profile.html"> My Restaurant</a>
+          <a href="menu.html"> Menu Management</a>
+          <a href="orders.html"> Orders</a>
+          <a href="reviews.html"> Reviews</a>
+        </nav>
+
+        <div class="logout">
+          <a href="login.html">Logout</a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-header">
+          <span class="menu-icon">☰</span>
+
+          <div class="restaurant-profile">
+            <img
+              src="image/barzralogo.jpg"
+              alt="Restaurant Profile Picture"
+              class="profile-picture"
+            />
+
+            <span class="restaurant-name">Bazra Coffee</span>
+          </div>
+        </header>
+
+        <section class="welcome">
+          <div>
+            <h1>Welcome, Bazra Coffee!</h1>
+            <p>Manage your restaurant, orders and menu from here.</p>
+          </div>
+        </section>
+
+        <section class="statistics">
+          <div class="stat-card">
+            <div class="stat-icon navy">🍴</div>
+            <div>
+              <h2>25</h2>
+              <p>Total Food Items</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon orange">🛒</div>
+            <div>
+              <h2>8</h2>
+              <p>New Orders</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon navy">✓</div>
+            <div>
+              <h2>32</h2>
+              <p>Completed Orders</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="dashboard-bottom">
+          <div class="orders-section">
+            <div class="section-header">
+              <h2>▤ Recent Orders</h2>
+              <a href="orders.html">View All →</a>
+            </div>
+
+            <div class="table-container">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Order #</th>
+                    <th>Customer</th>
+                    <th>Items</th>
+                    <th>Total</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr>
+                    <td>#1008</td>
+                    <td>Alemu Bekele</td>
+                    <td>Burger, Fries</td>
+                    <td>ETB 250</td>
+                    <td>Dec 4, 2026</td>
+                    <td><span class="pending">Pending</span></td>
+                    <td>
+                      <a href="orders.html" class="update-btn">Update</a>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>#1007</td>
+                    <td>Sara Ahmed</td>
+                    <td>Pizza, Cola</td>
+                    <td>ETB 300</td>
+                    <td>Dec 4, 2026</td>
+                    <td><span class="preparing">Preparing</span></td>
+                    <td>
+                      <a href="orders.html" class="update-btn">Update</a>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>#1006</td>
+                    <td>Daniel Tesfaye</td>
+                    <td>Pasta</td>
+                    <td>ETB 280</td>
+                    <td>Dec 3, 2026</td>
+                    <td><span class="ready">Ready</span></td>
+                    <td>
+                      <a href="orders.html" class="update-btn">Update</a>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>#1005</td>
+                    <td>Mekdes Girma</td>
+                    <td>Burger</td>
+                    <td>ETB 200</td>
+                    <td>Dec 3, 2026</td>
+                    <td><span class="delivered">Delivered</span></td>
+                    <td>
+                      <a href="orders.html" class="update-btn">View</a>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td>#1004</td>
+                    <td>Fitsum Abebe</td>
+                    <td>Pizza</td>
+                    <td>ETB 320</td>
+                    <td>Dec 2, 2026</td>
+                    <td><span class="delivered">Delivered</span></td>
+                    <td>
+                      <a href="orders.html" class="update-btn">View</a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="quick-actions">
+            <div class="section-header">
+              <h2>⚡ Quick Actions</h2>
+            </div>
+
+            <div class="action-list">
+              <a href="menu.html" class="action-btn orange-btn">
+                + Add New Food Item
+              </a>
+
+              <a href="menu.html" class="action-btn navy-btn">
+                ☷ Manage Menu
+              </a>
+
+              <a href="orders.html" class="action-btn navy-btn">
+                ▤ View Orders
+              </a>
+
+              <a href="reviews.html" class="action-btn navy-btn">
+                ★ View Reviews
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
