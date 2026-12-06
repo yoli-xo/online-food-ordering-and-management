@@ -1,1 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Menu Management</title>
+
+    <link rel="stylesheet" href="owner.css" />
+  </head>
+
+  <body>
+    <div class="dashboard">
+      <aside class="sidebar">
+        <div class="logo">
+          <h1>FOOD <span class="hub-text">HUB</span></h1>
+          <p>Delicious Food, Delivered</p>
+        </div>
+
+        <div class="owner-info">
+          <h3>Restaurant Owner</h3>
+        </div>
+
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="profile.html">My Restaurant</a>
+          <a href="menu.html" class="active">Menu Management</a>
+          <a href="orders.html">Orders</a>
+          <a href="reviews.html">Reviews</a>
+        </nav>
+
+        <div class="logout">
+          <a href="login.html">Logout</a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-header">
+          <span class="menu-icon">☰</span>
+          <div class="restaurant-profile">
+            <img
+              src="image/barzralogo.jpg"
+              alt="Restaurant Logo"
+              class="profile-picture"
+            />
+            <span class="restaurant-name">Bazra Coffee</span>
+          </div>
+        </header>
+
+        <section class="menu-heading">
+          <div>
+            <h1>🍴 Menu Management</h1>
+            <p>Add, update or remove your restaurant menu items.</p>
+          </div>
+        </section>
+
+        <section class="menu-controls">
+          <div class="menu-search">
+            <span>🔍</span>
+            <input
+              type="search"
+              placeholder="Search menu items..."
+              aria-label="Search menu items"
+            />
+          </div>
+
+          <div class="category-filters">
+            <a href="#" class="category-btn selected"> All Items </a>
+
+            <a href="#" class="category-btn"> Coffee </a>
+
+            <a href="#" class="category-btn"> Food </a>
+
+            <a href="#" class="category-btn"> Desserts </a>
+
+            <a href="#" class="category-btn"> Drinks </a>
+          </div>
+
+          <a href="addMenuItem.html" class="add-menu-btn">
+            + Add New Menu Item
+          </a>
+        </section>
+
+        <section class="menu-items">
+          <div class="menu-card">
+            <img
+              src="https://test.monarchparkview.com/public/storage/food-cover/1769589595.jpg"
+              alt="Red mojito"
+            />
+            <div class="menu-card-content">
+              <div class="menu-item-title">
+                <h2>Red mojito</h2>
+                <strong>ETB 320</strong>
+              </div>
+              <div class="menu-description">
+                <p>Strawberry</p>
+                <span class="available">Available</span>
+              </div>
+              <div class="menu-actions">
+                <a href="editMenuItem.html" class="edit-menu-btn"> ✎ Edit </a>
+                <a href="#" class="delete-menu-btn"> Delete </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://test.monarchparkview.com/public/storage/food-cover/1769590099.jpg"
+              alt="Virgin margarita"
+            />
+            <div class="menu-card-content">
+              <div class="menu-item-title">
+                <h2>Virgin margarita</h2>
+                <strong>ETB 550</strong>
+              </div>
+              <div class="menu-description">
+                <p>Orange and lemon</p>
+                <span class="available">Available</span>
+              </div>
+              <div class="menu-actions">
+                <a href="editMenuItem.html" class="edit-menu-btn"> ✎ Edit </a>
+                <a href="#" class="delete-menu-btn"> Delete </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://test.monarchparkview.com/public/storage/food-cover/1769329999.jpg"
+              alt="Tuna rice bowl"
+            />
+            <div class="menu-card-content">
+              <div class="menu-item-title">
+                <h2>Tuna rice bowl</h2>
+                <strong>ETB 790</strong>
+              </div>
+              <div class="menu-description">
+                <p>
+                  Seared tuna over jasmine rice with citrus glaze and greens.
+                </p>
+                <span class="available">Available</span>
+              </div>
+              <div class="menu-actions">
+                <a href="editMenuItem.html" class="edit-menu-btn"> ✎ Edit </a>
+                <a href="#" class="delete-menu-btn"> Delete </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <img
+              src="https://test.monarchparkview.com/public/storage/food-cover/1769330626.jpg"
+              alt="Creamy lemon linguine"
+            />
+            <div class="menu-card-content">
+              <div class="menu-item-title">
+                <h2>Creamy lemon linguine</h2>
+                <strong>ETB 690</strong>
+              </div>
+              <div class="menu-description">
+                <p>
+                  Velvety lemon cream sauce over linguine light yet indulgent.
+                </p>
+                <span class="available">Available</span>
+              </div>
+              <div class="menu-actions">
+                <a href="editMenuItem.html" class="edit-menu-btn"> ✎ Edit </a>
+                <a href="#" class="delete-menu-btn"> Delete </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <img src="image/menemen.jpg" alt="Menemen(turkey)" />
+            <div class="menu-card-content">
+              <div class="menu-item-title">
+                <h2>Menemen(turkey)</h2>
+                <strong>ETB 550</strong>
+              </div>
+              <div class="menu-description">
+                <p>
+                  Turkish style eggs simmered in tomato and pepper served
+                  rustic.
+                </p>
+                <span class="available">Available</span>
+              </div>
+              <div class="menu-actions">
+                <a href="editMenuItem.html" class="edit-menu-btn"> ✎ Edit </a>
+                <a href="#" class="delete-menu-btn"> Delete </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-card">
+            <img src="image/lasha.jpg" alt="Lahsa(yemen)" />
+
+            <div class="menu-card-content">
+              <div class="menu-item-title">
+                <h2>Lahsa(yemen)</h2>
+                <strong>ETB 550</strong>
+              </div>
+
+              <div class="menu-description">
+                <p>
+                  Spiced tomato egg skillet swirled with cheese and yameni
+                  warmth.
+                </p>
+                <span class="available">Available</span>
+              </div>
+
+              <div class="menu-actions">
+                <a href="editMenuItem.html" class="edit-menu-btn"> ✎ Edit </a>
+
+                <a href="#" class="delete-menu-btn"> Delete </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
 
