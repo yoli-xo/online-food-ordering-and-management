@@ -1,29 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f7fb;
+    background-color: #1C2B4F;
     margin: 20px;
 }
 
 .page {
-    width: 80%;
+    width: 100%;
     margin: auto;
 }
 
 .header {
-    background-color: #102a43;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    border: 2px solid #071a2b;
+     border-bottom: 1px solid #FFE5A3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
 }
 
 .header h1 {
-    margin: 0;
-    font-size: 2rem;
+     color: #FFE5A3;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
 }
 
 .header p {
     margin-bottom: 0;
+    color: #FFE5A3;
+}
+.home-link{
+    
+    color: #FFE5A3;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
 }
 
 .login-container {
@@ -35,21 +52,23 @@ body {
 }
 
 .login-box {
+    border-radius: 20px;
     width: 350px;
-    background-color: white;
-    border: 2px solid #183b5b;
+    background-color: #FFFFFF;
+    border: 2px solid #FFE5A3;
     padding: 25px;
 }
 
 .login-box h2 {
     text-align: center;
-    color: #102a43;
+    color: #1C2B4F;
     margin-top: 0;
 }
 
 .login-text {
     text-align: center;
     margin-bottom: 20px;
+    color: #1C2B4F;
 }
 
 form {
@@ -60,37 +79,43 @@ form {
 
 label {
     font-weight: bold;
-    color: #102a43;
+    color: #1C2B4F;
 }
 
 input {
     padding: 10px;
-    border: 1px solid #9aabba;
+    border: 1px solid #1C2B4F;
     font-size: 1rem;
 }
 
 button {
-    background-color: #102a43;
-    color: white;
-    border: 1px solid #071a2b;
+    background-color: #E7652F;
+    color: #FFFFFF;
+    border: 1px solid #E7652F;
     padding: 12px;
     font-size: 1rem;
     margin-top: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1C2B4F;
+    border-color: #1C2B4F;
 }
 
 .signup-text {
     text-align: center;
     margin-top: 20px;
-    color: #243b53;
+    color: #1C2B4F;
 }
 
 a {
-    color: #183b5b;
+    color: #E7652F;
 }
 
 .footer {
     text-align: center;
     margin-top: 20px;
     padding: 10px;
-    color: #526477;
+    color: #FFFFFF;
 }
