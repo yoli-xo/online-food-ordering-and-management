@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Admin Dashboard</title>
+    <title>Food Hub - Admin Dashboard</title>
     <link rel="stylesheet" href="admin.css">
 </head>
 
 <body>
 
     <div class="sidebar">
-        <h2>Food Ordering System</h2>
+        <h2>Food Hub</h2>
+        <p class="admin-label">ADMIN PANEL</p>
 
-        <a href="index.html">Dashboard</a>
+        <a href="index.html" class="active">Dashboard</a>
         <a href="customers.html">Customers</a>
         <a href="restaurants.html">Restaurants</a>
         <a href="orders.html">Orders</a>
@@ -19,16 +20,33 @@
 
     <div class="main">
 
-        <h1>Admin Dashboard</h1>
-        <p>Welcome to the Admin Panel</p>
-
-        <div class="admin-profile"
-            <h2> Admin profile </h2>
-            <p><strong>Name:</strong>admin</p>
-            <p><strong>Role</strong> system Administrator </p>
-            <p><strong>Email:</strong>admin@example.com</p>
+        <div class="top-bar">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Welcome back to Food Hub!</p>
+            </div>
+            <div class="admin-name">Admin</div>
         </div>
-        
+
+        <div class="food-banner">
+            <div>
+                <h2>Manage Food Hub</h2>
+                <p>Manage customers, restaurants, orders and delivery services in one place.</p>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+                 alt="Delicious burger">
+        </div>
+
+        <div class="admin-profile">
+            <h2>Admin Profile</h2>
+            <p><strong>Name:</strong> Admin</p>
+            <p><strong>Role:</strong> System Administrator</p>
+            <p><strong>Email:</strong> admin@example.com</p>
+        </div>
+
+        <h2 class="section-title">System Overview</h2>
+
         <div class="cards">
 
             <div class="card">
@@ -58,7 +76,7 @@
 
         </div>
 
-        <h2>Recent Orders</h2>
+        <h2 class="section-title">Recent Orders</h2>
 
         <table>
             <tr>
@@ -70,25 +88,29 @@
 
             <tr>
                 <td>101</td>
-                <td>rekik</td>
-                <td>Pizza hut</td>
+                <td>Rekik</td>
+                <td>Pizza House</td>
                 <td>Pending</td>
             </tr>
 
             <tr>
                 <td>102</td>
-                <td>newal</td>
-                <td>Burger club</td>
+                <td>Newal</td>
+                <td>Burger House</td>
                 <td>Delivered</td>
             </tr>
 
             <tr>
                 <td>103</td>
-                <td>natnael</td>
+                <td>Natnael</td>
                 <td>Food Corner</td>
                 <td>Preparing</td>
             </tr>
         </table>
+
+        <footer>
+            © 2026 Food Hub. All rights reserved.
+        </footer>
 
     </div>
 
