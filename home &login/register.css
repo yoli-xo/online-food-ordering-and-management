@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #1C2B4F;
+    font-family: Arial, sans-serif;
+    color: #FFFFFF;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 1px solid #FFE5A3;
+}
+
+.brand {
+    color: #FFE5A3;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.home-link {
+    color: #FFE5A3;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.home-link:hover {
+    color: #E7652F;
+}
+
+.page-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 20px;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 620px;
+    padding: 40px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.card-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    color: #E7652F;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.card-heading h1 {
+    color: #1C2B4F;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.intro {
+    max-width: 430px;
+    margin: 0 auto;
+    color: #445884;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.form-row {
+    display: flex;
+    gap: 18px;
+}
+
+.input-group {
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 19px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #1C2B4F;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 13px;
+    border: 1px solid #D9DEE8;
+    border-radius: 7px;
+    background-color: #F5F5F5;
+    color: #1C2B4F;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input::placeholder {
+    color: #8993A6;
+}
+
+.input-group input:focus {
+    border-color: #E7652F;
+    box-shadow: 0 0 0 3px rgba(231, 101, 47, 0.12);
+}
+
+.register-button {
+    width: 50%;
+    margin-top: 5px;
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    background-color: #E7652F;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.register-button:hover {
+    background-color: #1C2B4F;
+    transform: translateY(-2px);
+}
+
+.login-prompt {
+    margin-top: 23px;
+    color: #445884;
+    text-align: center;
+    font-size: 14px;
+}
+
+.login-prompt a {
+    color: #E7652F;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-prompt a:hover {
+    color: #1C2B4F;
+}
+
+.site-footer {
+    padding: 20px;
+    color: #FFE5A3;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media screen and (max-width: 600px) {
+    .site-header {
+        padding: 18px 22px;
+    }
+
+    .brand {
+        font-size: 26px;
+    }
+
+    .page-content {
+        padding: 30px 16px;
+    }
+
+    .register-card {
+        padding: 28px 22px;
+    }
+
+    .card-heading h1 {
+        font-size: 25px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
