@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Menu Item | Food Hub</title>
+    <link rel="stylesheet" href="owner.css" />
+  </head>
+  <body>
+     <div class="dashboard">
+      <aside class="sidebar">
+        <div class="logo">
+          <h1>FOOD <span class="hub-text">HUB</span></h1>
+          <p>Delicious Food, Delivered</p>
+        </div>
+
+        <div class="owner-info">
+          <h3>Restaurant Owner</h3>
+        </div>
+
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="profile.html">My Restaurant</a>
+          <a href="menu.html" class="active">Menu Management</a>
+          <a href="orders.html">Orders</a>
+          <a href="reviews.html">Reviews</a>
+        </nav>
+
+        <div class="logout">
+          <a href="login.html">Logout</a>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="top-header">
+          <span class="menu-icon">☰</span>
+          <div class="restaurant-profile">
+            <img
+              src="image/barzralogo.jpg"
+              alt="Restaurant Logo"
+              class="profile-picture"
+            />
+            <span class="restaurant-name">Bazra Coffee</span>
+          </div>
+        </header>
+
+      <!-- Edit Item Heading -->
+      <section class="edit-item-heading">
+        <div>
+          <h1>✏️ Edit Menu Item</h1>
+          <p>Update the details of your menu item.</p>
+        </div>
+
+        <a href="menu.html" class="back-menu-btn">← Back to Menu</a>
+      </section>
+
+      <!-- Edit Form -->
+      <form class="edit-item-form">
+        <div class="edit-form-content">
+          <!-- Left Side: Form Fields -->
+          <div class="edit-form-fields">
+            <section class="edit-item-section">
+              <h2>🍴 Food Information</h2>
+
+              <div class="edit-item-grid">
+                <div class="edit-form-group">
+                  <label for="food-name">Food Name *</label>
+                  <input
+                    type="text"
+                    id="food-name"
+                    value="Menemen(turkey)"
+                    required
+                  />
+                </div>
+
+                <div class="edit-form-group full-width">
+                  <label for="food-description">Food Description *</label>
+                  <textarea id="food-description" rows="3" required>Turkish style eggs simmered in tomato and pepper served
+                  rustic.
+</textarea
+                  >
+                </div>
+              </div>
+            </section>
+
+            <section class="edit-item-section">
+              <h2>💰 Price & Availability</h2>
+
+              <div class="edit-item-grid">
+                <div class="edit-form-group">
+                  <label for="food-price">Price (ETB) *</label>
+                  <input
+                    type="number"
+                    id="food-price"
+                    value="450"
+                    min="0"
+                    required
+                  />
+                </div>
+
+                <div class="edit-form-group">
+                  <label for="food-availability">Availability *</label>
+                  <select id="food-availability" required>
+                    <option value="available" selected>Available</option>
+                    <option value="unavailable">Unavailable</option>
+                  </select>
+                </div>
+              </div>
+            </section>
+
+            <section class="edit-item-section">
+              <h2>🖼️ Food Image</h2>
+
+              <div class="current-image">
+                <p>Current Image</p>
+                <img
+                  src="image/menemen.jpg"
+                  alt="Menemen(turkey)"
+                />
+              </div>
+
+              <div class="edit-upload-area">
+                <input
+                  type="file"
+                  id="food-image"
+                  accept=".jpg,.jpeg,.png,image/jpeg,image/png"
+                />
+                <p>
+                  Choose a new image if you want to replace the current one.
+                </p>
+                <small>Supported formats: JPG, JPEG and PNG.</small>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Side: Image Preview -->
+          <aside class="edit-image-preview">
+            <h2>Image Preview</h2>
+
+            <img src="image/menemen.jpg" alt="Menemen(turkey)" />
+          </aside>
+        </div>
+
+        <!-- Form Buttons -->
+        <div class="edit-item-actions">
+          <button type="submit" class="update-item-btn">
+            ✓ Update Menu Item
+          </button>
+
+          <a href="menu.html" class="cancel-edit-btn"> ✕ Cancel </a>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
