@@ -7,7 +7,9 @@
 
 <body>
 
+    <!-- SIDEBAR -->
     <div class="sidebar">
+
         <h2>Food Hub</h2>
         <p class="admin-label">ADMIN PANEL</p>
 
@@ -16,35 +18,51 @@
         <a href="restaurants.html">Restaurants</a>
         <a href="orders.html">Orders</a>
         <a href="deliverers.html">Deliverers</a>
+
     </div>
 
+    <!-- MAIN CONTENT -->
     <div class="main">
 
+        <!-- TOP BAR -->
         <div class="top-bar">
             <div>
                 <h1>Admin Dashboard</h1>
                 <p>Welcome back to Food Hub!</p>
             </div>
+
             <div class="admin-name">Admin</div>
         </div>
 
+        <!-- FOOD BANNER -->
         <div class="food-banner">
+
             <div>
-                <h2>Manage Food Hub</h2>
-                <p>Manage customers, restaurants, orders and delivery services in one place.</p>
+                <h2>Welcome to Food Hub</h2>
+                <p>
+                    Manage customers, restaurants, orders
+                    and delivery services from one place.
+                </p>
             </div>
 
-            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
-                 alt="Delicious burger">
+            <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+                alt="Delicious burger">
+
         </div>
 
+        <!-- ADMIN PROFILE -->
         <div class="admin-profile">
+
             <h2>Admin Profile</h2>
+
             <p><strong>Name:</strong> Admin</p>
             <p><strong>Role:</strong> System Administrator</p>
             <p><strong>Email:</strong> admin@example.com</p>
+
         </div>
 
+        <!-- SYSTEM OVERVIEW -->
         <h2 class="section-title">System Overview</h2>
 
         <div class="cards">
@@ -76,38 +94,46 @@
 
         </div>
 
+        <!-- RECENT ORDERS -->
         <h2 class="section-title">Recent Orders</h2>
 
-        <table>
-            <tr>
-                <th>Order ID</th>
-                <th>Customer</th>
-                <th>Restaurant</th>
-                <th>Status</th>
-            </tr>
+        <div class="table-container">
 
-            <tr>
-                <td>101</td>
-                <td>Rekik</td>
-                <td>Pizza House</td>
-                <td>Pending</td>
-            </tr>
+            <table>
 
-            <tr>
-                <td>102</td>
-                <td>Newal</td>
-                <td>Burger House</td>
-                <td>Delivered</td>
-            </tr>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Restaurant</th>
+                    <th>Status</th>
+                </tr>
 
-            <tr>
-                <td>103</td>
-                <td>Natnael</td>
-                <td>Food Corner</td>
-                <td>Preparing</td>
-            </tr>
-        </table>
+                <tr>
+                    <td>101</td>
+                    <td>Rekik</td>
+                    <td>Pizza House</td>
+                    <td><span class="status pending">Pending</span></td>
+                </tr>
 
+                <tr>
+                    <td>102</td>
+                    <td>Newal</td>
+                    <td>Burger House</td>
+                    <td><span class="status delivered">Delivered</span></td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Natnael</td>
+                    <td>Food Corner</td>
+                    <td><span class="status preparing">Preparing</span></td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <!-- FOOTER -->
         <footer>
             © 2026 Food Hub. All rights reserved.
         </footer>
