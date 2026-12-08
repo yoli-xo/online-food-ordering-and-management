@@ -19,6 +19,18 @@ nav a {
     text-decoration: none; 
     margin: 15px; 
     font-size: 14px; }
+.logout a {
+     padding: 15px 12px;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+    color: white;
+    text-decoration: none;
+}
+.logout a:hover{
+    background-color: #E7652F;
+    color: #FFFFFF;
+}
 .welcome { 
     display: flex; 
     justify-content: space-between; 
