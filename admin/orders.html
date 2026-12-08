@@ -1,62 +1,62 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Orders</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Hub - Orders</title>
     <link rel="stylesheet" href="admin.css">
 </head>
-
 <body>
 
-    <div class="sidebar">
-        <h2>Food Ordering System</h2>
+<div class="sidebar">
+    <h2>Food Hub</h2>
+    <a href="index.html">Dashboard</a>
+    <a href="restaurants.html">Restaurants</a>
+    <a href="customers.html">Customers</a>
+    <a href="orders.html" class="active">Orders</a>
+    <a href="deliverers.html">Deliverers</a>
+</div>
 
-        <a href="index.html">Dashboard</a>
-        <a href="customers.html">Customers</a>
-        <a href="restaurants.html">Restaurants</a>
-        <a href="orders.html">Orders</a>
-        <a href="deliverers.html">Deliverers</a>
+<div class="main">
+    <div class="top-bar">
+        <h2>Orders</h2>
+        <p>View and manage customer orders</p>
     </div>
 
-    <div class="main">
-        <h1>Orders</h1>
-        <p>Manage food orders placed by customers.</p>
-
-        <h2>Order List</h2>
-
+    <div class="table-container">
+        <h3>Recent Orders</h3>
         <table>
             <tr>
                 <th>Order ID</th>
                 <th>Customer</th>
                 <th>Restaurant</th>
-                <th>Total Amount</th>
+                <th>Amount (ETB)</th>
                 <th>Status</th>
             </tr>
-
             <tr>
                 <td>101</td>
-                <td>rekik</td>
-                <td>Pizza House</td>
-                <td>850 ETB</td>
-                <td>Pending</td>
-            </tr>
-
-            <tr>
-                <td>102</td>
-                <td>newal</td>
-                <td>Burger House</td>
-                <td>650 ETB</td>
+                <td>Rekik</td>
+                <td>Pizza hut</td>
+                <td>850</td>
                 <td>Delivered</td>
             </tr>
-
+            <tr>
+                <td>102</td>
+                <td>Newal</td>
+                <td>Burger club</td>
+                <td>450</td>
+                <td>Preparing</td>
+            </tr>
             <tr>
                 <td>103</td>
-                <td>natnael</td>
+                <td>Natnael</td>
                 <td>Food Corner</td>
-                <td>500 ETB</td>
-                <td>Preparing</td>
+                <td>650</td>
+                <td>Pending</td>
             </tr>
         </table>
     </div>
+</div>
 
 </body>
 </html>
