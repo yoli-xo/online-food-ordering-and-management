@@ -10,6 +10,7 @@ font-family: Arial, sans-serif;
 font-size: 30px;
 font-weight: bold;
     color: #FFE5A3;
+    
 }
 
 body{
@@ -27,11 +28,16 @@ header {
     
 }
 nav ul {
+
     list-style: none;
     display: flex;
     gap: 25px;
     align-items: center;
     color: #dfdcdc;
+}
+nav a{
+    text-decoration: none;
+    color: #FFE5A3;
 }
 nav{
     color: #FFE5A3;
@@ -42,6 +48,7 @@ nav{
     gap: 15px;
     align-items: center;
     color: #FFE5A3;
+    margin-top: 20px;
 }
 .logo{
     color: #FFE5A3;
