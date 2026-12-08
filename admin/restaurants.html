@@ -1,52 +1,58 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Restaurants</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Hub - Restaurants</title>
     <link rel="stylesheet" href="admin.css">
 </head>
 <body>
-    <div class="sidebar">
-        <h2>Food Ordering System</h2>
 
-        <a href="index.html">Dashboard</a>
-        <a href="customers.html">Customers</a>
-        <a href="restaurants.html">Restaurants</a>
-        <a href="orders.html">Orders</a>
-        <a href="deliverers.html">Deliverers</a>
+<div class="sidebar">
+    <h2>Food Hub</h2>
+    <a href="index.html">Dashboard</a>
+    <a href="restaurants.html" class="active">Restaurants</a>
+    <a href="customers.html">Customers</a>
+    <a href="orders.html">Orders</a>
+    <a href="deliverers.html">Deliverers</a>
+</div>
+
+<div class="main">
+    <div class="top-bar">
+        <h2>Restaurants</h2>
+        <p>Manage registered restaurants</p>
     </div>
-    <div class="main">
-        <h1>Restaurants</h1>
-        <p>Manage registered restaurants in the system.</p>
-        <h2>Restaurant List</h2>
+
+    <div class="table-container">
+        <h3>Restaurant List</h3>
         <table>
             <tr>
-                <th>Restaurant ID</th>
+                <th>ID</th>
                 <th>Restaurant Name</th>
                 <th>Location</th>
                 <th>Status</th>
             </tr>
-
             <tr>
                 <td>1</td>
-                <td>Pizza hut</td>
-                <td>mexico</td>
+                <td>Pizza Hut</td>
+                <td>Addis Ababa</td>
                 <td>Active</td>
             </tr>
-
             <tr>
                 <td>2</td>
                 <td>Burger club</td>
-                <td>Bole</td>
+                <td>Addis Ababa</td>
                 <td>Active</td>
             </tr>
-
             <tr>
                 <td>3</td>
                 <td>Food Corner</td>
-                <td>CMC</td>
+                <td>Addis Ababa</td>
                 <td>Active</td>
             </tr>
         </table>
     </div>
+</div>
+
 </body>
 </html>
