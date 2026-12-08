@@ -1,3 +1,4 @@
+/* FOOD HUB ADMIN - GENERAL STYLE */
 
 * {
     box-sizing: border-box;
@@ -6,24 +7,28 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #F1F5F9;
+    background-color: #F1F5F9;
     color: #334155;
 }
 
+/* SIDEBAR */
+
 .sidebar {
-    width: 230px;
-    min-height: 100vh;
-    background: #102A43;
-    padding: 25px 15px;
+    width: 240px;
+    height: 100vh;
+    background-color: #102A43;
     position: fixed;
     top: 0;
     left: 0;
+    padding: 25px 18px;
+    overflow-y: auto;
 }
 
 .sidebar h2 {
     color: #F59E0B;
     text-align: center;
-    font-size: 27px;
+    font-size: 28px;
+    margin-bottom: 8px;
 }
 
 .admin-label {
@@ -36,25 +41,28 @@ body {
 
 .sidebar a {
     display: block;
-    padding: 13px;
-    margin-bottom: 10px;
     color: #FFFFFF;
     text-decoration: none;
+    padding: 14px;
+    margin-bottom: 10px;
     border-radius: 6px;
+    font-size: 15px;
 }
 
 .sidebar a:hover,
 .sidebar a.active {
-    background: #F59E0B;
+    background-color: #F59E0B;
     color: #102A43;
 }
 
+/* MAIN CONTENT */
 
 .main {
-    margin-left: 230px;
+    margin-left: 240px;
     padding: 30px;
 }
 
+/* TOP BAR */
 
 .top-bar {
     display: flex;
@@ -73,19 +81,21 @@ body {
 }
 
 .admin-name {
-    background: #F59E0B;
+    background-color: #FFFFFF;
     color: #102A43;
     padding: 12px 20px;
-    border-radius: 6px;
+    border-radius: 8px;
     font-weight: bold;
+    border: 1px solid #E2E8F0;
 }
 
+/* DASHBOARD BANNER */
 
 .food-banner {
-    background: #102A43;
+    background-color: #102A43;
     color: #FFFFFF;
+    padding: 25px;
     border-radius: 12px;
-    padding: 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -98,7 +108,6 @@ body {
 }
 
 .food-banner p {
-    color: #FFFFFF;
     line-height: 1.6;
 }
 
@@ -109,25 +118,29 @@ body {
     border-radius: 10px;
 }
 
+/* ADMIN PROFILE */
 
 .admin-profile {
-    background: #FFFFFF;
+    background-color: #FFFFFF;
     padding: 22px;
-    margin-bottom: 25px;
     border-radius: 10px;
     border-left: 5px solid #F59E0B;
+    margin-bottom: 25px;
 }
 
 .admin-profile h2 {
     color: #102A43;
 }
 
+/* SECTION TITLES */
 
 .section-title {
     color: #102A43;
     margin-top: 30px;
+    margin-bottom: 18px;
 }
 
+/* DASHBOARD CARDS */
 
 .cards {
     display: grid;
@@ -136,11 +149,11 @@ body {
 }
 
 .card {
-    background: #FFFFFF;
-    padding: 20px;
+    background-color: #FFFFFF;
+    padding: 22px;
     border-radius: 10px;
     border-bottom: 4px solid #F59E0B;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
 .card h3 {
@@ -150,20 +163,26 @@ body {
 
 .card p {
     color: #F59E0B;
-    font-size: 23px;
+    font-size: 24px;
     font-weight: bold;
 }
 
+/* TABLES */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
 
 table {
     width: 100%;
     border-collapse: collapse;
-    background: #FFFFFF;
+    background-color: #FFFFFF;
     margin-top: 15px;
 }
 
 th {
-    background: #102A43;
+    background-color: #102A43;
     color: #FFFFFF;
     padding: 15px;
     text-align: left;
@@ -171,35 +190,98 @@ th {
 
 td {
     padding: 15px;
-    border-bottom: 1px solid #F1F5F9;
+    border-bottom: 1px solid #E2E8F0;
 }
 
 tr:hover {
-    background: #F1F5F9;
+    background-color: #F1F5F9;
 }
 
+/* STATUS LABELS */
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pending {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+.delivered {
+    background-color: #DCFCE7;
+    color: #166534;
+}
+
+.preparing {
+    background-color: #DBEAFE;
+    color: #1E40AF;
+}
+
+/* BUTTONS */
+
+button,
+.action-button {
+    background-color: #F59E0B;
+    color: #102A43;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+button:hover,
+.action-button:hover {
+    background-color: #D97706;
+}
+
+/* FORM ELEMENTS */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    margin: 8px 0 15px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+label {
+    color: #102A43;
+    font-weight: bold;
+}
+
+/* RESTAURANT IMAGES */
+
+.restaurant-image {
+    width: 90px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 7px;
+}
 footer {
     text-align: center;
-    padding: 25px;
     margin-top: 35px;
+    padding: 20px;
     color: #334155;
 }
 
-button {
-    background: #F59E0B;
-    color: #102A43;
-    border: none;
-    padding: 10px 18px;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
+/* MOBILE SCREEN */
 
 @media screen and (max-width: 768px) {
+
     .sidebar {
         position: relative;
         width: 100%;
-        min-height: auto;
+        height: auto;
     }
 
     .main {
@@ -218,6 +300,7 @@ button {
 
     .top-bar {
         flex-wrap: wrap;
-        gap: 10px;
+        gap: 12px;
     }
 }
+/* FOOTER */
