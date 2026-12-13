@@ -1,3 +1,4 @@
+![Food Hub Animated Banner](https://raw.githubusercontent.com/yoli-xo/online-food-ordering-and-management/main/food-hub-banner.gif)
 # 🍔 FOOD HUB 
 # Online Food Ordering and Management System
 
